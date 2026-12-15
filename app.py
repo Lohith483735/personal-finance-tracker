@@ -1,3 +1,4 @@
+from contextlib import contextmanager
 import csv
 import io
 import os
@@ -14,10 +15,15 @@ def create_app(config=None):
         app.config.update(config)
     os.makedirs(app.instance_path, exist_ok=True)
 
+    @contextmanager
     def db():
         conn = sqlite3.connect(app.config["DATABASE"])
-        conn.row_factory = sqlite3.Row
-        return conn
+        try:
+            conn.row_factory = sqlite3.Row
+            with conn:
+                yield conn
+        finally:
+            conn.close()
 
     with db() as conn:
         conn.executescript("""

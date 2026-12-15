@@ -38,4 +38,4 @@ Open http://127.0.0.1:5000.
 
 Run `python -m unittest discover -s tests -v`.
 
-Local single-user prototype; no authentication. Do not expose to the internet or upload personal financial records. Charts use Chart.js via CDN. Dashboard, budget calculations and category chart verified on Windows. Automated test rerun and manual edit/delete/export verification pending.
+Local single-user prototype; no authentication. Do not expose to the internet or upload personal financial records. Charts use Chart.js via CDN. Dashboard, budget calculations and category chart verified on Windows. All six automated tests passed on Windows after the SQLite connection fix, and manual edit, delete and CSV export checks passed (user-confirmed).

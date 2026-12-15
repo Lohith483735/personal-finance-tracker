@@ -2,6 +2,26 @@
 
 Local personal finance dashboard using Flask and SQLite, with INR amounts, transaction management, monthly budgets, spending charts and CSV export.
 
+## Features
+
+- Monthly income, expense and balance summaries
+- Create, edit and delete transactions
+- Monthly budgets and spending progress
+- Category-wise doughnut charts
+- CSV export and SQLite persistence
+- Integer paise storage, input validation and CSRF protection
+
+## Screenshots
+
+### Dashboard
+![Dashboard](Screenshot%202026-12-15%20164723.png)
+
+### Expense analytics
+![Expense analytics](Screenshot%202026-12-15%20164945.png)
+
+### Transaction management
+![Transactions](Screenshot%202026-12-15%20164740.png)
+
 ## Run on Windows
 
 ```powershell
@@ -18,4 +38,4 @@ Open http://127.0.0.1:5000.
 
 Run `python -m unittest discover -s tests -v`.
 
-Local single-user prototype; no authentication. Do not expose to the internet or upload personal financial records. Charts use Chart.js via CDN. Runtime testing pending.
+Local single-user prototype; no authentication. Do not expose to the internet or upload personal financial records. Charts use Chart.js via CDN. Dashboard, budget calculations and category chart verified on Windows. Automated test rerun and manual edit/delete/export verification pending.
